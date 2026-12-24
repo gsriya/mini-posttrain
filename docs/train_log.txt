@@ -1,0 +1,69 @@
+curation {'input': 2640, 'exact_dup': 240, 'near_dup': 2, 'length': 0, 'kept': 2398}; held-out names leaked into training text: 0
+params 822912, pretrain sequences 926
+pretrain step 0 loss 85.689 (0s)
+pretrain step 200 loss 1.998 (40s)
+pretrain step 400 loss 1.124 (86s)
+pretrain step 600 loss 0.680 (131s)
+pretrain step 799 loss 0.641 (178s)
+sft-closed step 0 loss 13.325 (0s)
+sft-closed step 200 loss 0.392 (45s)
+sft-closed step 400 loss 0.364 (91s)
+sft-closed step 600 loss 0.318 (136s)
+sft-closed step 800 loss 0.288 (179s)
+sft-closed step 999 loss 0.272 (224s)
+sft-agent step 0 loss 16.702 (0s)
+sft-agent step 200 loss 0.193 (47s)
+sft-agent step 400 loss 0.073 (93s)
+sft-agent step 600 loss 0.035 (138s)
+sft-agent step 800 loss 0.027 (183s)
+sft-agent step 999 loss 0.029 (225s)
+{
+ "curation": {
+  "input": 2640,
+  "exact_dup": 240,
+  "near_dup": 2,
+  "length": 0,
+  "kept": 2398
+ },
+ "heldout_name_leaks": 0,
+ "params": 822912,
+ "closed_book_sft": {
+  "seen_companies": {
+   "n": 400,
+   "exact_match": 0.17
+  },
+  "unseen_companies": {
+   "n": 400,
+   "exact_match": 0.085
+  }
+ },
+ "agent_sft": {
+  "seen_companies": {
+   "n": 400,
+   "exact_match": 0.715,
+   "valid_tool_call": 1.0,
+   "retrieval_hit": 1.0
+  },
+  "unseen_companies": {
+   "n": 400,
+   "exact_match": 0.5725,
+   "valid_tool_call": 0.995,
+   "retrieval_hit": 0.995
+  },
+  "unseen_companies_tool_disabled": {
+   "n": 400,
+   "exact_match": 0.0025,
+   "valid_tool_call": 0.995,
+   "retrieval_hit": 0.0
+  }
+ }
+}
+DPO pairs from model's own sampled mistakes: 511
+dpo-plain step 0 pref 0.693 nll 0.054 chosen-vs-ref +0.00
+dpo-plain step 100 pref 0.467 nll 0.153 chosen-vs-ref -5.02
+dpo-plain step 200 pref 0.276 nll 0.087 chosen-vs-ref -2.56
+dpo-plain step 299 pref 0.244 nll 0.134 chosen-vs-ref -4.96
+dpo+nll step 0 pref 0.693 nll 0.054 chosen-vs-ref +0.00
+dpo+nll step 100 pref 0.600 nll 0.058 chosen-vs-ref +0.25
+dpo+nll step 200 pref 0.498 nll 0.030 chosen-vs-ref +0.55
+dpo+nll step 299 pref 0.486 nll 0.034 chosen-vs-ref +0.52
