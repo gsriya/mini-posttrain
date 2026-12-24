@@ -1,0 +1,58 @@
+{
+ "agent_sft_unseen_accuracy_by_attribute": {
+  "year": 0.02,
+  "city": 0.72,
+  "ceo": 0.56,
+  "sector": 0.99
+ },
+ "examples": [
+  [
+   "When was Disuqu founded?",
+   "2006",
+   "2001",
+   "Disuqu: year 2006; city Bari; sector gaming; ceo Cleo."
+  ],
+  [
+   "When was Zodife founded?",
+   "1956",
+   "1964",
+   "Zodife: ceo Lea; year 1956; sector security; city Oslo."
+  ],
+  [
+   "Who runs Ravezo?",
+   "Cleo",
+   "Eli",
+   "Veruba: sector security; year 1972; city Turin; ceo Eli."
+  ],
+  [
+   "When was Rufepa founded?",
+   "2019",
+   "2007",
+   "Rufepa: city Oslo; year 2019; ceo Lea; sector logistics."
+  ],
+  [
+   "What year did Venepa start?",
+   "1973",
+   "1972",
+   "Venepa: year 1973; city Ghent; ceo Dev; sector agritech."
+  ],
+  [
+   "Where is Pabara based?",
+   "Lyon",
+   "Brno",
+   "Pabara: ceo Dev; year 2014; sector gaming; city Lyon."
+  ],
+  [
+   "When was Kaquka founded?",
+   "2017",
+   "200",
+   "Kaquka: ceo Lea; sector robotics; city Tartu; year 2017."
+  ],
+  [
+   "Who is the CEO of Quzoto?",
+   "Ana",
+   "Jun",
+   "Quzoto: year 2002; ceo Ana; sector security; city Turin."
+  ]
+ ]
+}
